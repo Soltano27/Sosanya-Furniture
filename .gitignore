@@ -1,0 +1,16 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+
+# Local environment and editor files
+.env*
+!.env.example
+.DS_Store
+*.log
+
+# Managed-platform diagnostic files
+.manus-logs/
+client/public/__manus__/
+
+

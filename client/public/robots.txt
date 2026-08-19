@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sosanya-upholsteries.manus.space/sitemap.xml
