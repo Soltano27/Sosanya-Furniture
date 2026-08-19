@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 // TODO: replace with your real production domain before deploying
-const siteUrl = "https://sosanya-upholsteries.com";
+const siteUrl = "https://sosanyafurnitures.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
