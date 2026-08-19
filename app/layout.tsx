@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 // TODO: replace with your real production domain before deploying
-const siteUrl = "https://sosanyafurnitures.com";
+const siteUrl = "https://sosanya-furniture.vercel.app";
+
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
