@@ -370,4 +370,4 @@ export const collections: Collection[] = [
   },
 ];
 
-export const serviceAreas = ["Abeokuta", "Sagamu", "Ijebu Ode", "Ibadan", "Odeda", "Ile-Ife"];
+export const serviceAreas = ["Abeokuta", "Sagamu", "Ijebu Ode", "Ibadan", "Odeda", "Osun State"];

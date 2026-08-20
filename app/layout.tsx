@@ -30,7 +30,7 @@ const localBusinessSchema = {
   telephone: "+2349066123925",
   email: "faruqsosanya@gmail.com",
   address: { "@type": "PostalAddress", streetAddress: "No. 22, Progressive Street", addressLocality: "Abeokuta", addressRegion: "Ogun State", addressCountry: "NG" },
-  areaServed: ["Abeokuta", "Sagamu", "Ijebu Ode", "Ibadan", "Odeda", "Ile-Ife"],
+  areaServed: ["Abeokuta", "Sagamu", "Ijebu Ode", "Ibadan", "Odeda", "Osun State"],
   sameAs: ["https://www.facebook.com/sosanyaulphostries/", "https://www.instagram.com/sosanya_ulphosteries/"],
 };
 
